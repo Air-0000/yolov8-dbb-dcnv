@@ -5,11 +5,15 @@
     "config": "yolov8n.yaml",
     "params_m": 3.16,
     "gflops": 8.7,
-    "latency_ms": 3.31,
-    "fps": 301.9,
-    "train_time_sec": 64.0,
-    "map50": 0.0699,
-    "map50_95": 0.0433
+    "latency_ms": 2.51,
+    "fps": 398.5,
+    "train_time_sec": 44.3,
+    "peak_vram_mb": 8078.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "final_loss": 395.8972,
+    "map50": 0.0757,
+    "map50_95": 0.0469
   },
   {
     "variant": "YOLOv8n-C2f-DBB",
@@ -17,11 +21,15 @@
     "config": "cfgs/yolov8-C2f-DBB.yaml",
     "params_m": 4.64,
     "gflops": 8.7,
-    "latency_ms": 4.87,
-    "fps": 205.1,
-    "train_time_sec": 82.4,
-    "map50": 0.0531,
-    "map50_95": 0.0329
+    "latency_ms": 7.04,
+    "fps": 142.0,
+    "train_time_sec": 70.7,
+    "peak_vram_mb": 11244.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "final_loss": 367.1858,
+    "map50": 0.0084,
+    "map50_95": 0.0052
   },
   {
     "variant": "YOLOv8n-C2f-DCNV4",
@@ -29,11 +37,15 @@
     "config": "cfgs/yolov8-C2f-DCNV4.yaml",
     "params_m": 2.89,
     "gflops": 8.7,
-    "latency_ms": 6.74,
-    "fps": 148.4,
-    "train_time_sec": 90.3,
-    "map50": 0.07,
-    "map50_95": 0.0434
+    "latency_ms": 7.54,
+    "fps": 132.6,
+    "train_time_sec": 79.5,
+    "peak_vram_mb": 11252.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "final_loss": 381.6416,
+    "map50": 0.0667,
+    "map50_95": 0.0414
   },
   {
     "variant": "YOLOv8n-DeepDBB",
@@ -41,11 +53,15 @@
     "config": "cfgs/yolov8-C2f-DeepDBB.yaml",
     "params_m": 5.86,
     "gflops": 8.7,
-    "latency_ms": 12.14,
-    "fps": 82.4,
-    "train_time_sec": 100.8,
-    "map50": 0.0906,
-    "map50_95": 0.0562
+    "latency_ms": 8.05,
+    "fps": 124.2,
+    "train_time_sec": 78.6,
+    "peak_vram_mb": 13408.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "final_loss": 413.3068,
+    "map50": 0.0819,
+    "map50_95": 0.0508
   },
   {
     "variant": "YOLOv8n-DBB-DCNV4 (Hybrid)",
@@ -53,10 +69,14 @@
     "config": "cfgs/yolov8-DBB-DCNV4.yaml",
     "params_m": 3.67,
     "gflops": 8.7,
-    "latency_ms": 6.65,
-    "fps": 150.4,
-    "train_time_sec": 89.8,
-    "map50": 0.0626,
-    "map50_95": 0.0388
+    "latency_ms": 4.4,
+    "fps": 227.4,
+    "train_time_sec": 63.8,
+    "peak_vram_mb": 13416.0,
+    "batch_size": 64,
+    "epochs": 30,
+    "final_loss": 358.8975,
+    "map50": 0.1148,
+    "map50_95": 0.0712
   }
 ]
