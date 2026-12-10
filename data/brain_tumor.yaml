@@ -1,0 +1,5 @@
+path: /home/constant/CodeBuddy/Dev/GitHubFix/yolo-repo/datasets/brain-tumor
+train: images/train
+val: images/val
+nc: 2
+names: ['negative', 'positive']

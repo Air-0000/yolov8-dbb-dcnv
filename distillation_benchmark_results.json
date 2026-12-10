@@ -1,0 +1,38 @@
+[
+  {
+    "role": "Teacher (Complex / High Capacity)",
+    "model": "YOLOv8n-DBB-DCNv4",
+    "ops": "DBB + DCNv4 (Custom CUDA kernel)",
+    "params_m": 3.8,
+    "fps": 231.2,
+    "latency_ms": 4.33,
+    "recall": 74.71,
+    "map50": 37.11,
+    "map50_95": 25.59,
+    "edge_ready": false
+  },
+  {
+    "role": "Direct Student (Vanilla Baseline)",
+    "model": "Vanilla YOLOv8n (No KD)",
+    "ops": "Pure Standard 3x3 Conv (Native)",
+    "params_m": 3.14,
+    "fps": 518.8,
+    "latency_ms": 1.93,
+    "recall": 81.61,
+    "map50": 42.71,
+    "map50_95": 29.28,
+    "edge_ready": true
+  },
+  {
+    "role": "Distilled Student (Simplified & Preserved)",
+    "model": "Vanilla YOLOv8n + KD",
+    "ops": "Pure Standard 3x3 Conv (Native, Zero CUDA plugins)",
+    "params_m": 3.14,
+    "fps": 521.6,
+    "latency_ms": 1.92,
+    "recall": 85.06,
+    "map50": 37.49,
+    "map50_95": 26.53,
+    "edge_ready": true
+  }
+]

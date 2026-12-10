@@ -1,0 +1,16 @@
+{
+  "variant": "Distilled YOLOv8n (Pure Standard Conv)",
+  "teacher": "YOLOv8n-DBB-DCNv4 (Hybrid)",
+  "desc": "Vanilla 3x3 Conv distilled from Deformable Teacher via multi-level feature & score imitation",
+  "params_m": 3.14,
+  "fused_params_m": 3.14,
+  "latency_ms": 2.02,
+  "fps": 495.0,
+  "train_time_sec": 120.1,
+  "map50": 39.61,
+  "map50_95": 26.52,
+  "precision": 37.14,
+  "recall": 78.16,
+  "weights": "runs/distill_study/distilled_yolov8n/weights/best.pt",
+  "custom_cuda_required": false
+}
